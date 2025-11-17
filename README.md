@@ -38,4 +38,4 @@ Any updates will be posted on this page.
 7. Contact Us
 If you have any questions about this Privacy Policy, you can contact us:
 Developer: Nitin Ambegave
-Email: [Your Email]
+Email: nitinambegave@gmail.com
